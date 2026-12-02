@@ -39,7 +39,7 @@ You, soon we hope!
 
 ## What we do
 
-The Creative Forum is the home of the department's creative and digital humanities work. It showcases [Variantes](https://campuspress.yale.edu/variantes/), our literary magazine, and our upcoming film festival, and it welcomes new projects as they take shape. We also support the collaborative activities described below, and welcome kin initiatives to join our umbrella. Talks, readings and other events now live on the [department website](https://span-port.yale.edu/).
+The Creative Forum is the home of the department's creative and digital humanities work. It showcases [Variantes](https://campuspress.yale.edu/variantes/), our literary magazine, and Luces, our upcoming film festival, and it welcomes new projects as they take shape. We also support the collaborative activities described below, and welcome kin initiatives to join our umbrella. Talks, readings and other events now live on the [department website](https://span-port.yale.edu/).
 
 
 <!-- ## A brief history
